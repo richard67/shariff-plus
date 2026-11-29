@@ -219,7 +219,7 @@ Once you have one of these backends up and running, insert its URL into the `dat
 
 ## Third-party integrations
 
-There are no third-party integrations of Shariff-Plus yet.
+* [TYPO3 CMS](https://packagist.org/packages/reelworx/rx-shariff).
 
 If you have created such an integration, e.g. an integration of Shariff-Plus into your favourite CMS, create a pull request on GitHub to let your integration be listed here, or send me an email with the details using the contact form on my homepage.
 
